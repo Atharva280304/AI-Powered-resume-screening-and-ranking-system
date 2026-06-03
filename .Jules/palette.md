@@ -1,0 +1,3 @@
+## 2024-05-20 - Adding Accessibility Attributes to Car Components
+**Learning:** Found that a variety of small Next.js components such as `Hero` or `Catalogue` did not have explicit `aria-label`s or keyboard navigability indicators like `focus-visible`. Since this application extensively uses Next.js and custom class names, standard components can be improved immediately just by adding standard ARIA properties and simple hover/focus classes that keep them easily interactive.
+**Action:** Always ensure that whenever an interactive element lacks screen-reader feedback or visible interaction states, especially those with customized CSS, standard attributes like `aria-label`, `aria-pressed`, and Tailwind focus utility classes are supplied.
